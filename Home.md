@@ -29,30 +29,9 @@ Dart sucks, use Javascript.
 Javascript sucks, use python.
 ```
 this.setState({
-    message: "Tactical nuke incoming!"//And your program crash without a reason, maybe the message needs a int value
+    message: "Tactical nuke incoming!"//And your program crash without a reason, maybe the message needs an int value
 })
 ```
 # A new language? Why not Python?
-Python sucks, use Brainfuck
-```
-
-                                                                        //Your code here
-                                                                    
-                                                                
-                                                            
-                                                        
-                                                    
-                                                
-                                            // <- Here is a if statement above
-                                        
-                                    
-                                
-                            
-                        
-                    
-                
-            
-        // <- what is this?
-    
-
-```
+Python sucks, use Brainfuck  
+For no reason
